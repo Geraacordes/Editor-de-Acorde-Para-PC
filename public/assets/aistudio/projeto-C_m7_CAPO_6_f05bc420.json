@@ -1,0 +1,118 @@
+{
+  "name": "C#m7",
+  "nameFontSize": 40,
+  "fretFontSize": 40,
+  "fingerFontSize": 44,
+  "markerFontSize": 44,
+  "fontFamily": "'Arial Black', 'Arial Bold', sans-serif",
+  "fontWeight": "900",
+  "italic": false,
+  "textThickness": 0,
+  "startFret": 1,
+  "nutThickness": 12,
+  "coverNutLineEnds": true,
+  "lineThickness": 7,
+  "mainColor": "#000000",
+  "nameColor": "#0000e0",
+  "barreColor": "#0000e0",
+  "markerColor": "#0000e0",
+  "editingColor": "#0000e0",
+  "backgroundColor": "#FFFFFF",
+  "chordSize": 1,
+  "widthMultiplier": 0.9,
+  "heightMultiplier": 1,
+  "nameOffset": -37,
+  "markerOffset": 21,
+  "fretOffset": 5,
+  "fingers": [
+    {
+      "string": 4,
+      "fret": 3,
+      "value": "2"
+    },
+    {
+      "string": 2,
+      "fret": 4,
+      "value": "3"
+    }
+  ],
+  "fretLabels": [
+    "",
+    "",
+    "4ª",
+    "",
+    "",
+    ""
+  ],
+  "bottomMarkers": [
+    "X",
+    "●",
+    "O",
+    "O",
+    "O",
+    "O"
+  ],
+  "strings": 6,
+  "frets": 5,
+  "barre": {
+    "active": true,
+    "fret": 2,
+    "startString": 1,
+    "endString": 5,
+    "thickness": 16
+  },
+  "capo": {
+    "active": true,
+    "fret": 0,
+    "color": "#00ff00",
+    "thickness": 20,
+    "showName": true,
+    "capoName": "Cap: Casa 1ª",
+    "capoNameColor": "#0000e0",
+    "capoNameFontSize": 20
+  },
+  "capoColor": "#00ff00",
+  "fillFingers": false,
+  "fillMarkers": false,
+  "orientation": "vertical",
+  "customColors": [
+    "#e00000",
+    "#0000c0",
+    "#0000e0",
+    "#ffffff",
+    "#ff0000",
+    "#00ff00",
+    "#600000"
+  ],
+  "arrows": [],
+  "stringColors": [],
+  "stringColorsGrid": {},
+  "isStringColoringActive": false,
+  "selectedStringColor": "#000000",
+  "isNumberColoringActive": false,
+  "selectedNumberColor": "#dc2626",
+  "isEditingFingerLetters": false,
+  "isRotateChartAndName": false,
+  "isIndividualDotActive": false,
+  "individualDotSize": 33,
+  "individualDotColor": "#0000e0",
+  "isTablatureMode": false,
+  "textRotation": 0,
+  "bottomMarkerColors": [
+    "",
+    "#0000e0",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "bottomMarkerSizes": [
+    0,
+    33,
+    0,
+    0,
+    0,
+    0
+  ],
+  "nutColor": "#000000"
+}

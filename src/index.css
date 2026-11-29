@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Modo Grafite Escuro: Títulos dos ícones, seções e ícone AJUSTES DE PROXIMIDADE em verde vibrante */
+.theme-grafite-escuro section > label,
+.theme-grafite-escuro section > div > label,
+.theme-grafite-escuro .section-header-title,
+.theme-grafite-escuro .icon-title-label,
+.theme-grafite-escuro [data-section-title="true"] {
+  color: #22c55e !important;
+  font-weight: 700 !important;
+}
+
+.theme-grafite-escuro section > label svg,
+.theme-grafite-escuro section > div > label svg,
+.theme-grafite-escuro .section-header-title svg,
+.theme-grafite-escuro .icon-title-label svg,
+.theme-grafite-escuro .proximity-icon,
+.theme-grafite-escuro .proximity-icon svg {
+  color: #22c55e !important;
+  stroke: #22c55e !important;
+}
+
+/* Exceção solicitada: Na opção Grafite Escuro, o ícone e a frase CASA INICIAL aparecem na cor preta */
+.theme-grafite-escuro #label-casa-inicial,
+.theme-grafite-escuro .label-casa-inicial,
+.theme-grafite-escuro span.label-casa-inicial {
+  color: #000000 !important;
+}
+
+.theme-grafite-escuro #label-casa-inicial svg,
+.theme-grafite-escuro .label-casa-inicial svg {
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+.theme-grafite-escuro input[type="range"] {
+  accent-color: #22c55e !important;
+}
+
+/* Modo Grafite Escuro: Frase abaixo de SALVAR SEM BORDAS E CONTORNOS em verde */
+.theme-grafite-escuro #aviso-cifras-word,
+.theme-grafite-escuro .aviso-cifras-word {
+  color: #22c55e !important;
+}
+
+/* Frase e contorno SALVAR ACORDE EM TAMANHO na cor do ícone SVG (#059669 / emerald-600) */
+#label-salvar-tamanho,
+.label-salvar-tamanho,
+#label-salvar-tamanho span,
+#label-salvar-tamanho svg {
+  color: #059669 !important;
+  stroke: #059669 !important;
+}
+
+#box-salvar-tamanho {
+  border-color: #059669 !important;
+}
+
